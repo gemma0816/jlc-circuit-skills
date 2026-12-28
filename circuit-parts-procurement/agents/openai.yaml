@@ -1,0 +1,4 @@
+interface:
+  display_name: "电路元件采购"
+  short_description: "核对立创料号与嘉立创贴片库存，合并重复需求并复算实际采购成本"
+  default_prompt: "使用 $circuit-parts-procurement 对照工程 BOM 核对在线配单，列出缺料、重复起购和节省建议。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 电路设计"
+  short_description: "用嘉立创 EDA 专业版完成电路设计、PCB 核验与生产文件导出"
+  default_prompt: "使用 $ai-circuit-design 核对项目需求，完成原理图、PCB 和生产文件检查，列出待实测项。"
